@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "5b37f907-941d-4e7f-ac4d-104b1d92d316")
+	(paper "A4")
+	(title_block
+		(title "be_iot_b")
+		(date "2025-10-02")
+		(rev "V0")
+		(company "BronzEdge Co")
+		(comment 1 "Sensor Module")
+	)
+	(lib_symbols)
+)

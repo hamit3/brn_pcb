@@ -1,0 +1,290 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "0e29a821-4150-46cf-8b53-a4263d5f36dd")
+	(paper "A4")
+	(title_block
+		(title "be_iot_b")
+		(date "2025-10-02")
+		(rev "V0")
+		(company "BronzEdge Co")
+		(comment 1 "Sensor Module")
+	)
+	(lib_symbols)
+	(text "SD CARD"
+		(exclude_from_sim no)
+		(at 172.212 139.7 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 1)
+				(bold yes)
+				(color 4 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "50cb8270-79f9-4384-b8a6-3842651e585b")
+	)
+	(text "nRF91"
+		(exclude_from_sim no)
+		(at 88.9 139.7 0)
+		(effects
+			(font
+				(size 5 5)
+				(thickness 1)
+				(bold yes)
+				(color 4 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "b59d54c7-71f5-4f3a-ba56-d78b00fa0d94")
+	)
+	(sheet
+		(at 162.56 113.03)
+		(size 50.8 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 194 153 255 1.0000)
+		)
+		(uuid "1bd50b90-cdf6-456e-9257-fd70b7383efd")
+		(property "Sheetname" "SDCARD"
+			(at 162.56 112.3184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sdcard.kicad_sch"
+			(at 162.56 159.3346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "be_iot_v_v0"
+				(path "/0e29a821-4150-46cf-8b53-a4263d5f36dd"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.5336 42.5704)
+		(size 51.054 46.736)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 199 249 255 1.0000)
+		)
+		(uuid "48d1d1f8-8ddb-44b0-8202-45d9c60fde93")
+		(property "Sheetname" "POWER"
+			(at 38.354 67.3354 0)
+			(effects
+				(font
+					(size 5 5)
+					(bold yes)
+					(color 16 0 0 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER.kicad_sch"
+			(at 27.5336 89.891 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "be_iot_v_v0"
+				(path "/0e29a821-4150-46cf-8b53-a4263d5f36dd"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125.0696 42.0624)
+		(size 50.292 46.482)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 2 255 1.0000)
+		)
+		(uuid "4e71f315-7ad8-43da-ad74-a74ff5f0917b")
+		(property "Sheetname" "nRF52"
+			(at 138.43 67.31 0)
+			(effects
+				(font
+					(size 5 5)
+					(bold yes)
+					(color 10 0 0 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CPU.kicad_sch"
+			(at 125.0696 89.129 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 125.0696 42.0624 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "be_iot_v_v0"
+				(path "/0e29a821-4150-46cf-8b53-a4263d5f36dd"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 217.7796 39.5224)
+		(size 50.292 46.482)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 2 255 0 1.0000)
+		)
+		(uuid "8d0ad4d5-9612-48cb-994f-52977fcc5c5f")
+		(property "Sheetname" "SENSORS"
+			(at 226.06 64.77 0)
+			(effects
+				(font
+					(size 5 5)
+					(bold yes)
+					(color 6 0 0 1)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SENSOR.kicad_sch"
+			(at 217.7796 86.589 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "be_iot_v_v0"
+				(path "/0e29a821-4150-46cf-8b53-a4263d5f36dd"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 74.93 114.3)
+		(size 50.292 44.196)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 152 255 1.0000)
+		)
+		(uuid "981be4bd-de31-4164-b5e1-accc6195100d")
+		(property "Sheetname" "LTE"
+			(at 74.93 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LTE.kicad_sch"
+			(at 74.93 159.0806 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "be_iot_v_v0"
+				(path "/0e29a821-4150-46cf-8b53-a4263d5f36dd"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "pagelayout_default.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAOBwUSALZZTh8gkx7NYG6WKzWfxz4igyxMdJi9ZFvlYmN6X0kQHGRgQwBBAEcA/dcxDFuu
+				3/L8MPyPqww/5lKz6wdj33rJFKu8xa3rfjNGsDF/1Y7fal2/GcX2T9Xe4+8627xr7RoQ+A3eqK34
+				hWbtAtgSe8rWcOYailC/x7/6CaUpG87Nk61b3VPPPFc5+83YetuwoWzZ13XXjyA1jLE/09cgjYVt
+				1W6/fjvm+7obnCkUb3H7LosrAkTQB45Dpqmhi6uWndMXtWrjxYjQFGwIZjSjSUWFNkwKQR/8qSLn
+				vGX/61ZvlvraJjNlR8QmZ8OuqgrG9yTXfwOAwCtIipIkiZKyEKMEYQLK7dIMw4mJ4TFNUkRY1MWT
+				La1q6dc2RDBK7FeJjA+6ar87JuIQDCIX40GO0dtPsYwtnT2jD4jyqZF1oAFRiEpoFBQUJEkHYESE
+				Bq0blQZ4CGw1+gJvJsPNNWbAcJy2Lw9My/cHRcv5Hv7AsisfSJaguXmem7g5m8W4IUZnTkD1ZJQg
+				R0NkhKvc9rLpqVA+O0xhtZ0dzD6BB8U3gsdYMBM+vK3A6RGAxEQ8CJ0iHNFE/8CHp+eChRVGnt5j
+				acT+Mer1gi+vyEZeVkiBjNu2IkhNMnUy59wC/rg+D+knBdEkZuVDXX+HYzrGbqBk6ueXRZkTJXPf
+				h8QTT9zB4HZlYoW6LTMJ5T6QY3Ox5rm94GwIaEUBWD7cahOHcGl2NUgDVYI12qlZQVVRiFECmLmY
+				HzkFWSJs/H45dKgW/ICSBg==|
+			)
+			(checksum "310CF7CA5004202A47F18B2460666603")
+		)
+	)
+)
